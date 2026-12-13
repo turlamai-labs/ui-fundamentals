@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>界面设计的基本功——从像素到体验</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 46rem;
+  font: 17px/1.8 -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  background: #faf7f0; color: #2b2a26; }
+a { color: #8a5a2a; }
+nav.toc h1 { font-size: 1.5rem; }
+nav.toc .tagline { color: #7a736a; margin: .2rem 0 2rem; }
+nav.toc section h2 { font-size: 1.05rem; color: #8a5a2a; margin: 1.8rem 0 .6rem; }
+nav.toc ol { list-style: none; padding-left: 0; margin: 0; }
+nav.toc li { margin: .45rem 0; }
+nav.toc li a { text-decoration: none; font-weight: 600; }
+nav.toc li span { display: block; color: #7a736a; font-size: .88rem; }
+article h1 { font-size: 1.45rem; margin: 2.5rem 0 .8rem; }
+article h2 { font-size: 1.2rem; margin: 2.2rem 0 .8rem; }
+article h3 { font-size: 1.05rem; margin: 1.6rem 0 .6rem; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border-left: 3px solid #c9a06a;
+  background: rgba(201, 160, 106, .08); border-radius: 0 6px 6px 0; }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .9em;
+  background: rgba(120, 110, 90, .14); padding: .1em .35em; border-radius: 4px; }
+pre { padding: 1rem 1.2rem; border-radius: 8px; overflow-x: auto; background: #24211c; }
+pre code { background: none; color: #e8e2d5; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .92rem; }
+th, td { border: 1px solid rgba(120, 110, 90, .35); padding: .45rem .7rem; text-align: left; }
+th { background: rgba(201, 160, 106, .14); }
+p.figure { border: 1px dashed rgba(138, 90, 42, .5); border-radius: 8px;
+  padding: .8rem 1rem; color: #8a5a2a; background: rgba(201, 160, 106, .06); font-size: .9rem; }
+hr { border: none; border-top: 1px solid rgba(120, 110, 90, .3); margin: 3rem 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1d1b17; color: #d8d2c4; }
+  a { color: #d9a86a; }
+  nav.toc li span, nav.toc .tagline { color: #97907f; }
+  th, td { border-color: rgba(200, 190, 170, .25); }
+}
+@media print {
+  body { max-width: none; font-size: 11pt; }
+  nav.toc { page-break-after: always; }
+  article { page-break-before: always; }
+  pre, blockquote, p.figure { border: 1pt solid #999; }
+}
+</style>
+</head>
+<body>
+<nav class="toc">
+<h1>界面设计的基本功</h1>
+<p class="tagline">从像素到体验:从视觉的原理到与设计师及 AI Agent 协作</p>
+<section><h2>序章</h2><ol><li><a href="#00-prologue">序章 按钮明明在那里，用户就是看不见</a><span>客服收到投诉「找不到确认按钮」，埋点数据却显示人人都点过它。界面没问题，代码没问题——问题出在视觉权重：按钮在那里，但没有被看见。</span></li></ol></section>
+
+
+
+
+
+</nav>
+<main>
+<article id="00-prologue"><h1>序章 按钮明明在那里，用户就是看不见</h1><p class="summary">客服收到投诉「找不到确认按钮」，埋点数据却显示人人都点过它。界面没问题，代码没问题——问题出在视觉权重：按钮在那里，但没有被看见。</p><h2>序章 按钮明明在那里，用户就是看不见</h2>
+<blockquote>客服收到投诉「找不到确认按钮」，埋点数据却显示人人都点过它。界面没问题，代码没问题——问题出在视觉权重：按钮在那里，但没有被看见。</blockquote>
+<p>（本章待写。）</p>
+<ul>
+  <li>悬案场景：一个「看不见的确认按钮」，A/B 数据与投诉并存。</li>
+  <li>排查路径：埋点、路径分析、可用性测试——按钮被找到之前，视线已经路过它三次。</li>
+  <li>真相：旁边的主操作色块更重，按钮在层级里排到了第三位；这不是 bug，是设计。</li>
+  <li>立论：界面设计不是美化，是注意力与任务的编排；本书把「说不清的顺眼」拆成可验证的机制。</li>
+</ul></article>
+</main>
+</body>
+</html>
