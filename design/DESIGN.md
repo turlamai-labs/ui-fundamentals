@@ -14,7 +14,7 @@
 
 ## 迁移 Folio 后的契约
 
-对齐家族「静读档」（quiet-reading profile，见 [folio 设计契约]（https://github.com/turlamai/folio/blob/main/design/DESIGN.md））：暖纸底、克制强调色、正文 17px 起、800px 版心上限、三栏断点布局、Ctrl/⌘+K 搜索、章末勘误入口。验收以实际书页为准：`raco folio build && raco folio check` 后按 1440、900、390 px 三档宽度实测。
+对齐家族「静读档」（quiet-reading profile，见 [folio 设计契约]（https://github.com/turlamai-labs/folio/blob/main/design/DESIGN.md））：暖纸底、克制强调色、正文 17px 起、800px 版心上限、三栏断点布局、Ctrl/⌘+K 搜索、章末勘误入口。验收以实际书页为准：`raco folio build && raco folio check` 后按 1440、900、390 px 三档宽度实测。
 
 ## 本书验收清单
 
