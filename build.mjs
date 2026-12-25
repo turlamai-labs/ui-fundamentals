@@ -182,7 +182,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>界面设计的基本功——从像素到体验</title>
+<title>界面设计的基本功——看得懂好坏，提得出要求</title>
 <style>
 :root { color-scheme: light dark; }
 body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 46rem;
@@ -228,7 +228,7 @@ hr { border: none; border-top: 1px solid rgba(120, 110, 90, .3); margin: 3rem 0;
 <body>
 <nav class="toc">
 <h1>界面设计的基本功</h1>
-<p class="tagline">从像素到体验:从视觉的原理到与设计师及 AI Agent 协作</p>
+<p class="tagline">看得懂好坏，提得出要求:从视觉的原理到与设计师及 AI Agent 协作</p>
 ${toc}
 </nav>
 <main>
