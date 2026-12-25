@@ -2,7 +2,7 @@
 
 ## 当前形态：立项骨架
 
-本仓处于立项阶段，沿用家族（fundamentals、media-fundamentals、schematics、mechanicals、design）的初稿形态：章节源文件 `chapters/*.md` + `build.mjs` 生成单文件静态书站 `docs/index.html`。书站无运行时 JS，支持深色模式（CSS 媒体查询）与打印样式，版心约 720px，章节间锚点导航。
+本仓处于立项阶段，沿用家族（fundamentals、media-fundamentals、schematics、mechanical-design、design）的初稿形态：章节源文件 `chapters/*.md` + `build.mjs` 生成单文件静态书站 `docs/index.html`。书站无运行时 JS，支持深色模式（CSS 媒体查询）与打印样式，版心约 720px，章节间锚点导航。
 
 源文件格式与 Folio 出版链路兼容：首行 `# 标题` 作为章节标题，第一个 blockquote 作为章节描述，文件名数字前缀决定排序。迁移 Folio 时章节内容零改动，新增 `folio.rktd` 与 `pollen-pilot/` 适配器即可。
 
